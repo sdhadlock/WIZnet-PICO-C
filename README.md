@@ -67,6 +67,9 @@ Examples are available at '**WIZnet-PICO-C/examples/**' directory. As of now, fo
 - [**UDP multicast**][link-UDP_multicast]
 	- [**UDP multicast receiver**][link-UDP_multicast_receiver]
 - [**uPnP**][link-upnp]
+- [**WebSocket**][link-websocket]
+	- [**Client**][link-websocket_client]
+	- [**Server**][link-websocket_server]
 
 Note that **ioLibrary_Driver**, **mbedtls**, **pico-sdk** are needed to run ethernet examples.
 
@@ -480,6 +483,9 @@ Link
 [link-UDP_multicast]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/udp_multicast
 [link-UDP_multicast_receiver]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/udp_multicast/udp_multicast_receiver
 [link-upnp]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/upnp
+[link-websocket]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/websocket
+[link-websocket_client]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/websocket/client
+[link-websocket_server]: https://github.com/WIZnet-ioNIC/WIZnet-PICO-C/tree/main/examples/websocket/server
 [link-iolibrary_driver]: https://github.com/Wiznet/ioLibrary_Driver
 [link-mbedtls]: https://github.com/ARMmbed/mbedtls
 [link-pico_sdk]: https://github.com/raspberrypi/pico-sdk

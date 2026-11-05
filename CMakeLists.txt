@@ -141,6 +141,13 @@ add_compile_options(
         -Wno-maybe-uninitialized
         )
 
+# GCC 14 or later treats incompatible pointer types as an error in C.
+# ioLibrary wizchip_conf.c (W6100 reg_wizchip_spi_cbfunc) assigns void (*)(uint8_t *, datasize_t)
+# to void (*)(uint8_t *, uint16_t), so keep it as a warning for W6100.
+if(${WIZNET_CHIP} STREQUAL W6100)
+    add_compile_options($<$<COMPILE_LANGUAGE:C>:-Wno-error=incompatible-pointer-types>)
+endif()
+
 # Hardware-specific examples in subdirectories:
 add_subdirectory(examples)
 
