@@ -45,15 +45,17 @@
 
 #else
 /* SPI */
-#define SPI_PORT spi0
+#define SPI_PORT spi1
 #define SPI_CLK  10
 
-#define PIN_SCK 18
-#define PIN_MOSI 19
-#define PIN_MISO 16
-#define PIN_CS 17
-#define PIN_RST 20
-#define PIN_INT 21
+/* Hand-wired WIZnet Ethernet HAT on spi1 (see the top-level README pinout).
+   SCK/MOSI/MISO must be spi1 SCK/TX/RX pins; CS/RST/INT are plain GPIOs. */
+#define PIN_SCK 14
+#define PIN_MOSI 11
+#define PIN_MISO 12
+#define PIN_CS 15
+#define PIN_RST 13
+#define PIN_INT 10
 
 /* Use SPI DMA */
 //#define USE_SPI_DMA // if you want to use SPI DMA, uncomment.
