@@ -2,7 +2,7 @@
 cmake_minimum_required(VERSION 3.12)
  
 # Set board
-# set(BOARD_NAME WIZnet_Ethernet_HAT)
+set(BOARD_NAME WIZnet_Ethernet_HAT)
 # set(BOARD_NAME W5100S_EVB_PICO)
 # set(BOARD_NAME W5500_EVB_PICO)
 # set(BOARD_NAME W55RP20_EVB_PICO)
@@ -10,11 +10,11 @@ cmake_minimum_required(VERSION 3.12)
 # set(BOARD_NAME W6300_EVB_PICO)
 # set(BOARD_NAME W5500_EVB_PICO2)
 # set(BOARD_NAME W6100_EVB_PICO2)
-set(BOARD_NAME W6300_EVB_PICO2)
+# set(BOARD_NAME W6300_EVB_PICO2)
 
 
 if(${BOARD_NAME} STREQUAL WIZnet_Ethernet_HAT)
-    #set(PICO_PLATFORM rp2350) #If you are using WIZnet_ethernet_HAT with Pico2, uncomment it.
+    set(PICO_PLATFORM rp2350) #If you are using WIZnet_ethernet_HAT with Pico2, uncomment it.
     set(WIZNET_CHIP W5100S)
     add_definitions(-D_WIZCHIP_=W5100S)
     add_definitions(-DDEVICE_BOARD_NAME=WIZnet_Ethernet_HAT)
